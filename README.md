@@ -121,7 +121,7 @@ An AI-assisted campaign management platform for tabletop RPGs, helping game mast
 ## 📈 Contribution Activity
 
 <p align="left">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mitchsteamy&theme=github-compact&hide_border=true&area=true" alt="Contribution activity graph" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mitchsteamy&theme=github_dark" alt="Contribution activity graph" />
 </p>
 
 ---
