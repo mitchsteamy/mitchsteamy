@@ -1,4 +1,4 @@
-![MasterHead](https://www.internetcreation.net/wp-content/uploads/2015/04/banner-web-development.png](https://blog.apnic.net/wp-content/uploads/2019/12/Code_Banner.png?v=01c180ba8859097e3a5835e9af8a416f8d738c611d1b9a1cedd42faf02339b2d)
+![MasterHead](https://www.internetcreation.net/wp-content/uploads/2015/04/banner-web-development.png)
 
 <h1 align="center">Hi 👋, I'm Mitch</h1>
 
@@ -122,8 +122,8 @@ An AI-assisted campaign management platform for tabletop RPGs, helping game mast
 
 ## 📈 Contribution Activity
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mitchsteamy&theme=github-compact&hide_border=true&area=true" alt="Contribution activity graph" />
+<p align="left">
+  <img height="170" src="https://streak-stats.demolab.com?user=mitchsteamy&theme=transparent&hide_border=true&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E" alt="GitHub streak" />
 </p>
 
 ---
