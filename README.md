@@ -1,5 +1,3 @@
-![MasterHead]([https://deskito.online/assets/images/setups/cozy-home-office-setup.webp](https://img.magnific.com/premium-photo/cozy-tech-workspace-surrounded-by-lush-greenery-multiple-monitors_1048258-26116.jpg))
-
 <h1 align="center">Hi 👋, I'm Mitch</h1>
 
 <h3 align="center">Full-stack software engineer building web, mobile, and AI-powered applications.</h3>
