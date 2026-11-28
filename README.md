@@ -1,4 +1,4 @@
-![MasterHead]([https://deskito.online/assets/images/setups/cozy-home-office-setup.webp](https://img.magnific.com/premium-photo/cozy-tech-workspace-surrounded-by-lush-greenery-multiple-monitors_1048258-26116.jpg?semt=ais_hybrid&w=740&q=80))
+![MasterHead]([https://deskito.online/assets/images/setups/cozy-home-office-setup.webp](https://img.magnific.com/premium-photo/cozy-tech-workspace-surrounded-by-lush-greenery-multiple-monitors_1048258-26116.jpg))
 
 <h1 align="center">Hi 👋, I'm Mitch</h1>
 
