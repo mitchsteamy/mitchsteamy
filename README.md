@@ -1,7 +1,4 @@
-![MasterHead](https://img.magnific.com/premium-photo/cozy-home-office-setup-coders-featuring-dual-monitors-lush-green-plants-warm-natural-light-environment-ideal-remote-work_1037297-74676.jpg)
-
 <h1 align="center">Hi 👋, I'm Mitch</h1>
-
 <h3 align="center">Full-stack software engineer building web, mobile, and AI-powered applications.</h3>
 
 <p align="center">
