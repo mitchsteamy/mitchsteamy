@@ -1,44 +1,83 @@
+![MasterHead](https://www.internetcreation.net/wp-content/uploads/2015/04/banner-web-development.png)
 
-# Hey, I'm Mitch 👋
+<h1 align="center">Hi 👋, I'm Mitch</h1>
 
-### Full-stack software engineer | Web, mobile & AI-powered applications
+<h3 align="center">Full-stack software engineer building web, mobile, and AI-powered applications.</h3>
 
-I'm a software engineer based in Louisville, Kentucky. I enjoy building thoughtful, reliable software and solving interesting problems across the entire stack — from database architecture and backend services to polished user experiences.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1500&color=58A6FF&center=true&vCenter=true&width=600&lines=Full-Stack+Software+Engineer;Web+%26+Mobile+Development;AI-Powered+Applications;Always+Building+Something+New" alt="Typing SVG" />
+</p>
 
-[Portfolio](https://mitch-embry.me) · [LinkedIn](https://linkedin.com/in/mitchell-embry-362239213) · [Email](mailto:mitch.embry61@gmail.com)
+<p align="center">
+  <a href="https://mitch-embry.me">Portfolio</a> •
+  <a href="https://linkedin.com/in/mitchell-embry-362239213">LinkedIn</a> •
+  <a href="mailto:mitch.embry61@gmail.com">Email</a>
+</p>
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🏥 Building healthcare and research software at the University of Kentucky's Markey Cancer Center.
-- 💻 Developing end-to-end applications across web, mobile, and backend systems.
-- 🤖 Exploring AI-powered applications, LLM integrations, and agentic workflows.
-- 📚 Building StoryBloom, an AI-powered children's book creation platform.
-- 🎲 Building CampaignBrain, an intelligent toolkit for tabletop role-playing games.
-- 🌱 Always learning, experimenting, and building something new.
+<img align="right" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif" width="260" alt="Coding gif" />
+
+- 🏥 Software engineer at the **University of Kentucky's Markey Cancer Center**
+- 🔭 Currently building **StoryBloom** and **CampaignBrain**
+- 🤖 Exploring **AI agents, LLM orchestration, and intelligent systems**
+- 🌱 Growing deeper in **AI and software architecture**
+- 💬 Ask me about **React, React Native, Next.js, Node.js, PostgreSQL**
+- 📍 Based in **Louisville, Kentucky**
+- 📫 Reach me at **mitch.embry61@gmail.com**
+
+<br clear="right"/>
 
 ---
 
-## 🛠️ Technologies & Tools
+## 🌐 Connect With Me
 
-### Frontend & Mobile
+<p align="left">
+  <a href="https://linkedin.com/in/mitchell-embry-362239213">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="42" alt="LinkedIn" />
+  </a>
+  <a href="https://twitter.com/mitchembry">
+    <img src="https://skillicons.dev/icons?i=twitter" width="42" alt="Twitter" />
+  </a>
+  <a href="https://instagram.com/mitchsteamy">
+    <img src="https://skillicons.dev/icons?i=instagram" width="42" alt="Instagram" />
+  </a>
+  <a href="mailto:mitch.embry61@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" width="42" alt="Email" />
+  </a>
+</p>
 
-[![Frontend](https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css)](https://skillicons.dev)
+---
 
-React · React Native · Expo · Next.js · TypeScript · JavaScript
+## 🛠️ Tech Stack
 
-### Backend & Data
+### Languages
 
-[![Backend](https://skillicons.dev/icons?i=nodejs,express,postgres,firebase,mongodb,py)](https://skillicons.dev)
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=js,ts,py,html,css,bash" alt="Languages" />
+</p>
 
-Node.js · Express · PostgreSQL · Sequelize · Firebase · REST APIs
+### Frameworks & Libraries
 
-### Infrastructure & Development
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,sequelize" alt="Frameworks" />
+</p>
 
-[![Tools](https://skillicons.dev/icons?i=linux,bash,git,github,vscode)](https://skillicons.dev)
+**React Native · Expo · React · Next.js · Express**
 
-Linux · Bash · Git · GitHub · PM2 · Server Management · Application Deployment
+### Databases & Infrastructure
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,firebase,linux,nginx" alt="Databases and infrastructure" />
+</p>
+
+### Development Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,npm,postman" alt="Development tools" />
+</p>
 
 ---
 
@@ -46,38 +85,63 @@ Linux · Bash · Git · GitHub · PM2 · Server Management · Application Deploy
 
 ### 🏥 myPath KY
 
-A healthcare platform connecting cancer patients with support services, educational resources, and patient navigators. Includes a cross-platform mobile application, navigator dashboard, and backend infrastructure.
+A healthcare platform connecting cancer patients with support services, educational resources, and patient navigators.
+
+`React Native` `Expo` `React` `Node.js` `PostgreSQL` `FHIR`
 
 ### 📚 StoryBloom
 
 An AI-powered storytelling platform that transforms personal photos into personalized, illustrated children's books.
 
+`Next.js` `Generative AI` `Image Generation`
+
 ### 🎲 CampaignBrain
 
-An AI-assisted campaign management platform for tabletop role-playing games, designed to help game masters build worlds, develop narratives, organize their material, and prepare sessions.
+An AI-assisted campaign management platform for tabletop RPGs, helping game masters build worlds, organize campaigns, prepare sessions, and manage interconnected narratives.
+
+`AI Agents` `LLMs` `Worldbuilding` `Campaign Management`
 
 ---
 
-## 🧠 Areas of Interest
+## 📊 GitHub Stats
 
-- AI application development and LLM orchestration
-- AI agents and intelligent workflows
-- Full-stack application and system architecture
-- Cross-platform mobile development
-- Healthcare interoperability and FHIR
-- Database design and backend systems
-- Creative tools and interactive storytelling
-- Human-centered software design
+<p align="center">
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mitchsteamy&theme=github_dark" alt="GitHub profile overview" />
+</p>
 
----
+<p align="center">
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mitchsteamy&theme=github_dark" alt="GitHub stats" />
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mitchsteamy&theme=github_dark" alt="Top languages" />
+</p>
 
-## 🌐 Let's Connect
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mitch-embry.me)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mitchell-embry-362239213)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mitch.embry61@gmail.com)
+<p align="center">
+  <img width="100%" src="https://streak-stats.demolab.com/?user=mitchsteamy&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
+</p>
 
 ---
 
-*I like building things that are useful, interesting, and enjoyable to use.*
+## 📈 Contribution Activity
 
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mitchsteamy&theme=github-compact&hide_border=true&area=true" alt="Contribution activity graph" />
+</p>
+
+---
+
+## 🧠 Current Focus
+
+- 🤖 AI agents and LLM-powered applications
+- 🏗️ Software architecture and scalable systems
+- 🔗 Healthcare interoperability and FHIR integrations
+- 📱 Cross-platform mobile development
+- 🎨 Creative applications of generative AI
+
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=mitchsteamy&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+</p>
+
+<p align="center">
+  <i>Always learning. Always experimenting. Always building.</i>
+</p>
