@@ -1,76 +1,83 @@
-![MasterHead](https://www.internetcreation.net/wp-content/uploads/2015/04/banner-web-development.png)
 
-<h1 align="center">Hi 👋, I'm Mitch</h1>
-<h3 align="center">Full-stack developer building polished web and mobile experiences.</h3>
+# Hey, I'm Mitch 👋
 
-<p align="center">
-  <a href="https://mitch-embry.me">Portfolio</a>
-</p>
+### Full-stack software engineer | Web, mobile & AI-powered applications
 
-<br />
+I'm a software engineer based in Louisville, Kentucky. I enjoy building thoughtful, reliable software and solving interesting problems across the entire stack — from database architecture and backend services to polished user experiences.
+
+[Portfolio](https://mitch-embry.me) · [LinkedIn](https://linkedin.com/in/mitchell-embry-362239213) · [Email](mailto:mitch.embry61@gmail.com)
+
+---
 
 ## 👨‍💻 About Me
 
-<div>
-  <img align="right" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif" width="260" alt="Coding gif" />
-
-- 🔭 Currently working on **StoryBloom** in **Next.js**
-- 🎮 Also building **Dindin** and **Reely** in **React Native**
-- 🌱 Currently learning **Unity** and **C#**
-- 💬 Ask me about **React, React Native, Next.js, Node.js**
-- 📫 Reach me at **mitch.embry61@gmail.com**
-
-</div>
-
-<br clear="right"/>
+- 🏥 Building healthcare and research software at the University of Kentucky's Markey Cancer Center.
+- 💻 Developing end-to-end applications across web, mobile, and backend systems.
+- 🤖 Exploring AI-powered applications, LLM integrations, and agentic workflows.
+- 📚 Building StoryBloom, an AI-powered children's book creation platform.
+- 🎲 Building CampaignBrain, an intelligent toolkit for tabletop role-playing games.
+- 🌱 Always learning, experimenting, and building something new.
 
 ---
 
-## 🌐 Connect With Me
+## 🛠️ Technologies & Tools
 
-<p align="left">
-  <a href="https://linkedin.com/in/mitchell-embry-362239213" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin" width="42" alt="LinkedIn" />
-  </a>
-  <a href="https://twitter.com/mitchembry" target="_blank">
-    <img src="https://skillicons.dev/icons?i=twitter" width="42" alt="Twitter" />
-  </a>
-  <a href="https://instagram.com/mitchsteamy" target="_blank">
-    <img src="https://skillicons.dev/icons?i=instagram" width="42" alt="Instagram" />
-  </a>
-  <a href="https://fb.com/mitch.embry.1" target="_blank">
-    <img src="https://skillicons.dev/icons?i=facebook" width="42" alt="Facebook" />
-  </a>
-</p>
+### Frontend & Mobile
 
----
+[![Frontend](https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css)](https://skillicons.dev)
 
-## 🛠️ Tech Stack
+React · React Native · Expo · Next.js · TypeScript · JavaScript
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,js,ts,html,css,firebase,mongodb,postgres,python,git" alt="Tech stack" />
-</p>
+### Backend & Data
+
+[![Backend](https://skillicons.dev/icons?i=nodejs,express,postgres,firebase,mongodb,py)](https://skillicons.dev)
+
+Node.js · Express · PostgreSQL · Sequelize · Firebase · REST APIs
+
+### Infrastructure & Development
+
+[![Tools](https://skillicons.dev/icons?i=linux,bash,git,github,vscode)](https://skillicons.dev)
+
+Linux · Bash · Git · GitHub · PM2 · Server Management · Application Deployment
 
 ---
 
-## 📊 GitHub Stats
+## 🚀 What I'm Building
 
-<p align="left">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mitchsteamy&theme=github_dark" alt="GitHub stats" />
-</p>
+### 🏥 myPath KY
 
-<p align="left">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mitchsteamy&theme=github_dark" alt="Top languages" />
-</p>
+A healthcare platform connecting cancer patients with support services, educational resources, and patient navigators. Includes a cross-platform mobile application, navigator dashboard, and backend infrastructure.
 
-<p align="left">
-  <img height="170" src="https://streak-stats.demolab.com?user=mitchsteamy&theme=transparent&hide_border=true&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E" alt="GitHub streak" />
-</p>
+### 📚 StoryBloom
+
+An AI-powered storytelling platform that transforms personal photos into personalized, illustrated children's books.
+
+### 🎲 CampaignBrain
+
+An AI-assisted campaign management platform for tabletop role-playing games, designed to help game masters build worlds, develop narratives, organize their material, and prepare sessions.
 
 ---
 
-## 🚀 Current Focus
+## 🧠 Areas of Interest
 
-- Improving and shipping **Dindin**
-- Building out **Reely**
-- Growing deeper in **mobile development** and **Unity**
+- AI application development and LLM orchestration
+- AI agents and intelligent workflows
+- Full-stack application and system architecture
+- Cross-platform mobile development
+- Healthcare interoperability and FHIR
+- Database design and backend systems
+- Creative tools and interactive storytelling
+- Human-centered software design
+
+---
+
+## 🌐 Let's Connect
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mitch-embry.me)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mitchell-embry-362239213)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mitch.embry61@gmail.com)
+
+---
+
+*I like building things that are useful, interesting, and enjoyable to use.*
+
