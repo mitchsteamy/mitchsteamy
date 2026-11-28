@@ -120,8 +120,8 @@ An AI-assisted campaign management platform for tabletop RPGs, helping game mast
 
 ## 📈 Contribution Activity
 
-<p align="left">
-  <img height="170" src="https://streak-stats.demolab.com?user=mitchsteamy&theme=transparent&hide_border=true&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E" alt="GitHub streak" />
+<p align="center">
+  <img width="100%" src="https://ghchart.rshah.org/39d353/mitchsteamy" alt="GitHub Contribution Calendar" />
 </p>
 
 ---
