@@ -1,4 +1,4 @@
-![MasterHead](https://www.internetcreation.net/wp-content/uploads/2015/04/banner-web-development.png)
+![MasterHead](https://img.magnific.com/free-photo/laptop-with-glowing-screen-table-dark-top-view-copy-space_169016-51607.jpg)
 
 <h1 align="center">Hi 👋, I'm Mitch</h1>
 
