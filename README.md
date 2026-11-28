@@ -1,4 +1,4 @@
-![MasterHead](https://www.internetcreation.net/wp-content/uploads/2015/04/banner-web-development.png)
+![MasterHead](https://deskito.online/assets/images/setups/cozy-home-office-setup.webp)
 
 <h1 align="center">Hi 👋, I'm Mitch</h1>
 
