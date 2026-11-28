@@ -121,15 +121,7 @@ An AI-assisted campaign management platform for tabletop RPGs, helping game mast
 ## 📈 Contribution Activity
 
 <p align="left">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mitchsteamy&theme=github_dark" alt="GitHub stats" />
-</p>
-
-<p align="left">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mitchsteamy&theme=github_dark" alt="Top languages" />
-</p>
-
-<p align="left">
-  <img height="170" src="https://streak-stats.demolab.com?user=mitchsteamy&theme=transparent&hide_border=true&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E" alt="GitHub streak" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mitchsteamy&theme=github-compact&hide_border=true&area=true" alt="Contribution activity graph" />
 </p>
 
 ---
